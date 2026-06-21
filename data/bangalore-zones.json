@@ -1,0 +1,2501 @@
+[
+  {
+    "id": 1,
+    "name": "Snow City Bangalore",
+    "slug": "snow-city-bangalore",
+    "category": "Snow & Ice",
+    "location": {
+      "area": "Rajajinagar",
+      "address": "No. 93/A, Rajajinagar Industrial Area",
+      "city": "Bangalore",
+      "pincode": "560044",
+      "lat": 12.9897,
+      "lng": 77.553
+    },
+    "pricing": {
+      "adult": 699,
+      "child": 499,
+      "couple": 1299
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "20:00",
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00"
+      ],
+      "slot_duration_mins": 90,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 80,
+    "rating": 4.3,
+    "review_count": 2840,
+    "description": "Experience real snow at -10°C inside Bangalore's iconic snow dome. India's first snow theme park with snow slides, igloo, and magical snowfall. A unique experience unlike anything else in South India.",
+    "highlights": [
+      "Real snow at -10°C",
+      "Snow slides & igloo",
+      "Magical snowfall experience",
+      "Snowman building",
+      "Bumper cars on ice"
+    ],
+    "amenities": [
+      "Snow gear provided",
+      "Locker room",
+      "Cafeteria",
+      "Photography",
+      "Restrooms",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Warm innerwear",
+      "Socks",
+      "Closed shoes"
+    ],
+    "age_limit": "All ages",
+    "tags": [
+      "Snow Play",
+      "Ice Slide",
+      "Igloo",
+      "Family",
+      "Kids"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/688660/pexels-photo-688660.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3009793/pexels-photo-3009793.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1671979/pexels-photo-1671979.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Amazing experience! My kids absolutely loved it. The snow was real and the staff was very helpful.",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Rahul K",
+        "rating": 4,
+        "comment": "Great fun for the whole family. A bit crowded on weekends but totally worth it!",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Sneha R",
+        "rating": 4,
+        "comment": "Unique experience in Bangalore. Snow gear is provided. Book in advance on weekends.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#00c9ff",
+    "emoji": "❄️",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "family",
+      "birthday"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Wonderla Amusement Park",
+    "slug": "wonderla-bangalore",
+    "category": "Amusement Park",
+    "location": {
+      "area": "Mysore Road",
+      "address": "28th Km, Mysore Road",
+      "city": "Bangalore",
+      "pincode": "562109",
+      "lat": 12.8338,
+      "lng": 77.3791
+    },
+    "pricing": {
+      "adult": 1199,
+      "child": 999,
+      "couple": 2199
+    },
+    "timings": {
+      "open": "11:00",
+      "close": "18:00",
+      "slots": [
+        "11:00",
+        "13:00"
+      ],
+      "slot_duration_mins": 360,
+      "days_open": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 3000,
+    "rating": 4.6,
+    "review_count": 18520,
+    "description": "South India's #1 amusement park with 60+ thrilling rides, water slides, wave pools and live entertainment shows. A full-day adventure for the entire family with world-class attractions.",
+    "highlights": [
+      "60+ rides including rollercoasters",
+      "Wave pool & water park",
+      "Live DJ & dance shows",
+      "4D & VR experiences",
+      "Resort stay available"
+    ],
+    "amenities": [
+      "Free parking",
+      "Changing rooms",
+      "Restaurants & food stalls",
+      "First aid",
+      "Lockers",
+      "ATM"
+    ],
+    "what_to_carry": [
+      "Swimwear",
+      "Sunscreen",
+      "Extra clothes",
+      "Waterproof sandals"
+    ],
+    "age_limit": "3+ years",
+    "tags": [
+      "Water Rides",
+      "Dry Rides",
+      "Shows",
+      "Family",
+      "Thrill"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&q=80",
+      "https://images.unsplash.com/photo-1568171920-9cef31bbf1e2?w=800&q=80",
+      "https://images.unsplash.com/photo-1596194483220-e58c42984deb?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Arjun S",
+        "rating": 5,
+        "comment": "Best amusement park in South India hands down! The wave pool is incredible. Go on a weekday to avoid crowds.",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Meera T",
+        "rating": 5,
+        "comment": "We spent the entire day here and still didn't cover everything. Amazing value for money!",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Vikram B",
+        "rating": 4,
+        "comment": "Fantastic rides! The rollercoaster is a must-try. Food inside is decent but a bit pricey.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#ff6b35",
+    "emoji": "🎢",
+    "collections": [
+      "outdoor",
+      "family",
+      "full-day"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Smaaash Entertainment",
+    "slug": "smaaash-koramangala",
+    "category": "Gaming Zone",
+    "location": {
+      "area": "Koramangala",
+      "address": "Forum Mall, Hosur Road",
+      "city": "Bangalore",
+      "pincode": "560029",
+      "lat": 12.9352,
+      "lng": 77.6105
+    },
+    "pricing": {
+      "adult": 499,
+      "child": 399,
+      "couple": 899
+    },
+    "timings": {
+      "open": "11:00",
+      "close": "22:00",
+      "slots": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00",
+        "19:00"
+      ],
+      "slot_duration_mins": 120,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 150,
+    "rating": 4.1,
+    "review_count": 3210,
+    "description": "India's largest entertainment gaming destination with VR games, cricket simulators, bowling alleys, F1 racing simulators and a full sports bar. The ultimate hangout for groups and corporates.",
+    "highlights": [
+      "VR gaming zone",
+      "Cricket simulator",
+      "10-lane bowling",
+      "F1 racing simulator",
+      "Laser tag arena"
+    ],
+    "amenities": [
+      "Sports bar & diner",
+      "Party rooms",
+      "WiFi",
+      "Lockers",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Comfortable shoes",
+      "Valid ID (for bar)"
+    ],
+    "age_limit": "All ages (bar 21+)",
+    "tags": [
+      "VR Games",
+      "Cricket",
+      "Bowling",
+      "F1 Sim",
+      "Corporate"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1511882150382-421056c89033?w=800&q=80",
+      "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=800&q=80",
+      "https://images.unsplash.com/photo-1556438064-2d7646166914?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Karan P",
+        "rating": 4,
+        "comment": "Amazing place for a group outing! The VR games are next level. Cricket simulator is super fun.",
+        "date": "1 day ago"
+      },
+      {
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Great for corporate team outings. Bowling lanes are well maintained. Booking in advance is a must.",
+        "date": "5 days ago"
+      },
+      {
+        "name": "Aakash R",
+        "rating": 4,
+        "comment": "F1 simulator felt incredibly real! Could spend hours here easily.",
+        "date": "1 week ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#7c3aed",
+    "emoji": "🎮",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "date-night",
+      "birthday",
+      "corporate"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "EVO Indoor Karting",
+    "slug": "evo-karting-bangalore",
+    "category": "Adventure Sports",
+    "location": {
+      "area": "Domlur",
+      "address": "No. 1, HAL Old Airport Road",
+      "city": "Bangalore",
+      "pincode": "560071",
+      "lat": 12.962,
+      "lng": 77.639
+    },
+    "pricing": {
+      "adult": 600,
+      "child": 400,
+      "couple": 1100
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "21:00",
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00"
+      ],
+      "slot_duration_mins": 30,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 20,
+    "rating": 4.4,
+    "review_count": 3400,
+    "description": "Bangalore's premier indoor go-karting circuit with a 300m track, electric karts and professional timing system. Feel the rush of racing in a safe, climate-controlled environment.",
+    "highlights": [
+      "300m indoor circuit",
+      "Electric karts",
+      "Pro lap timing system",
+      "Race suits & helmets provided",
+      "Race instructor on track"
+    ],
+    "amenities": [
+      "Safety gear included",
+      "Changing rooms",
+      "Café",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Comfortable clothes",
+      "Closed-toe shoes mandatory"
+    ],
+    "age_limit": "8+ years, min height 120cm",
+    "tags": [
+      "Go-Kart",
+      "Racing",
+      "Indoor",
+      "Corporate",
+      "Thrill"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1541178735493-479c1a27ed24?w=800&q=80",
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "https://images.unsplash.com/photo-1504472478235-9bc48ba4d60f?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Rohit V",
+        "rating": 5,
+        "comment": "Best karting experience in Bangalore! The electric karts are super fast. Staff is very professional.",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Ananya S",
+        "rating": 4,
+        "comment": "Really fun! Even beginners can enjoy it. The lap timing adds a competitive edge.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Dev M",
+        "rating": 5,
+        "comment": "Went with my office team. Everyone had a blast! The track layout is really well designed.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#f59e0b",
+    "emoji": "🏎️",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "date-night",
+      "thrill"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Sky Jumper Trampoline Park",
+    "slug": "sky-jumper-bangalore",
+    "category": "Adventure Sports",
+    "location": {
+      "area": "Hebbal",
+      "address": "Esteem Mall, Hebbal",
+      "city": "Bangalore",
+      "pincode": "560024",
+      "lat": 13.045,
+      "lng": 77.5929
+    },
+    "pricing": {
+      "adult": 499,
+      "child": 399,
+      "couple": 950
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "21:00",
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 80,
+    "rating": 4.3,
+    "review_count": 2900,
+    "description": "India's largest trampoline park chain with massive free-jump arenas, foam pits, dodgeball courts and ninja warrior courses. Pure high-energy fun for all ages!",
+    "highlights": [
+      "Free jump arena",
+      "Giant foam pit",
+      "Dodgeball court",
+      "Basketball dunk zone",
+      "Ninja warrior course"
+    ],
+    "amenities": [
+      "Grip socks provided",
+      "Lockers",
+      "Café",
+      "Party packages"
+    ],
+    "what_to_carry": [
+      "Comfortable sports clothes",
+      "Hair tie for long hair"
+    ],
+    "age_limit": "3+ years",
+    "tags": [
+      "Trampoline",
+      "Foam Pit",
+      "Dodgeball",
+      "Kids",
+      "Fitness"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1521537634581-0dced2fee2ef?w=800&q=80",
+      "https://images.unsplash.com/photo-1580893206515-d2b3c5e52f21?w=800&q=80",
+      "https://images.unsplash.com/photo-1548438294-1ad5d5f4f063?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Nisha K",
+        "rating": 5,
+        "comment": "My kids absolutely love this place! The foam pit is their favourite. Great for burning off energy!",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Suresh L",
+        "rating": 4,
+        "comment": "Went for my daughter's birthday party. Staff was super helpful and the kids had a fantastic time!",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Pooja G",
+        "rating": 4,
+        "comment": "Fun for adults too! Dodgeball with friends is hilarious. Book the 60-min slot for best value.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#10b981",
+    "emoji": "🤸",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "birthday",
+      "family"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Aqua Planet Water Park",
+    "slug": "aqua-planet-bangalore",
+    "category": "Water Park",
+    "location": {
+      "area": "Kanakapura Road",
+      "address": "Near NICE Road Junction, Kanakapura Road",
+      "city": "Bangalore",
+      "pincode": "560062",
+      "lat": 12.8726,
+      "lng": 77.5422
+    },
+    "pricing": {
+      "adult": 799,
+      "child": 599,
+      "couple": 1499
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "17:00",
+      "slots": [
+        "10:00",
+        "13:00"
+      ],
+      "slot_duration_mins": 180,
+      "days_open": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 400,
+    "rating": 4.1,
+    "review_count": 7200,
+    "description": "Sprawling water park with 30+ water rides, a massive wave pool, lazy river and a dedicated kids' splash zone. The perfect summer escape just outside Bangalore.",
+    "highlights": [
+      "Giant wave pool",
+      "Lazy river ride",
+      "30+ water slides",
+      "Kids' splash zone",
+      "Rain dance area"
+    ],
+    "amenities": [
+      "Changing rooms",
+      "Lockers",
+      "Towel rental",
+      "Restaurants",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Swimwear",
+      "Sunscreen SPF 50+",
+      "Extra clothes",
+      "Waterproof sandals"
+    ],
+    "age_limit": "All ages",
+    "tags": [
+      "Water Park",
+      "Wave Pool",
+      "Slides",
+      "Summer",
+      "Family"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1482164565953-04b62dcac1cd?w=800&q=80",
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Raj C",
+        "rating": 4,
+        "comment": "Great water park! The wave pool is huge and the slides are thrilling. Best visited on weekdays.",
+        "date": "4 days ago"
+      },
+      {
+        "name": "Lakshmi P",
+        "rating": 4,
+        "comment": "Perfect summer outing with family. Kids loved the splash zone. Food stalls inside are good too!",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Amit T",
+        "rating": 4,
+        "comment": "Good value for money. The lazy river is super relaxing after all the thrilling slides!",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#3b82f6",
+    "emoji": "🌊",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "family",
+      "full-day"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Play Arena",
+    "slug": "play-arena-marathahalli",
+    "category": "Sports Zone",
+    "location": {
+      "area": "Marathahalli",
+      "address": "Outer Ring Road, Near Marathahalli Bridge",
+      "city": "Bangalore",
+      "pincode": "560037",
+      "lat": 12.959,
+      "lng": 77.6974
+    },
+    "pricing": {
+      "adult": 350,
+      "child": 250,
+      "couple": 650
+    },
+    "timings": {
+      "open": "06:00",
+      "close": "22:00",
+      "slots": [
+        "06:00",
+        "08:00",
+        "10:00",
+        "16:00",
+        "18:00",
+        "20:00"
+      ],
+      "slot_duration_mins": 90,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 200,
+    "rating": 4.2,
+    "review_count": 4300,
+    "description": "Multi-sport arena with 15+ sports facilities including football, cricket, badminton, skating and swimming. The go-to destination for weekend sports with professional coaching available.",
+    "highlights": [
+      "5-a-side football",
+      "Cricket nets",
+      "Badminton courts",
+      "Skating rink",
+      "Swimming pool"
+    ],
+    "amenities": [
+      "Changing rooms",
+      "Pro shop",
+      "Coaching",
+      "Cafeteria",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Sports clothes",
+      "Sports shoes",
+      "Water bottle"
+    ],
+    "age_limit": "All ages",
+    "tags": [
+      "Football",
+      "Cricket",
+      "Badminton",
+      "Skating",
+      "Sports"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80",
+      "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=80",
+      "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Siddharth N",
+        "rating": 4,
+        "comment": "Best multi-sport facility in East Bangalore! The football turf is top-notch. Affordable too.",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Kavya R",
+        "rating": 4,
+        "comment": "Play badminton here every weekend. Courts are well maintained. Staff is friendly.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Manish K",
+        "rating": 5,
+        "comment": "Great place for morning sports. Swimming pool is clean. Highly recommend the coaching sessions!",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#06b6d4",
+    "emoji": "⚽",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "fitness"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Innovative Film City",
+    "slug": "innovative-film-city",
+    "category": "Theme Park",
+    "location": {
+      "area": "Bidadi",
+      "address": "Bangalore-Mysore Highway, Bidadi",
+      "city": "Bangalore",
+      "pincode": "562109",
+      "lat": 12.7984,
+      "lng": 77.3931
+    },
+    "pricing": {
+      "adult": 850,
+      "child": 650,
+      "couple": 1599
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "18:00",
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00"
+      ],
+      "slot_duration_mins": 240,
+      "days_open": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 500,
+    "rating": 4,
+    "review_count": 9870,
+    "description": "A complete entertainment complex near Bangalore with haunted house, cartoon city, mini zoo, bowling alley and film sets. A unique blend of Bollywood magic and family fun.",
+    "highlights": [
+      "Haunted house",
+      "Cartoon city for kids",
+      "Mini zoo",
+      "Bowling alley",
+      "Bollywood film sets"
+    ],
+    "amenities": [
+      "Food court",
+      "Parking",
+      "ATM",
+      "Souvenir shop"
+    ],
+    "what_to_carry": [
+      "Comfortable walking shoes",
+      "Camera",
+      "Sunscreen"
+    ],
+    "age_limit": "All ages",
+    "tags": [
+      "Haunted House",
+      "Mini Zoo",
+      "Bowling",
+      "Family",
+      "Bollywood"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80",
+      "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80",
+      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Geeta M",
+        "rating": 4,
+        "comment": "Spent a full day here with kids. The haunted house is genuinely scary! Kids loved cartoon city.",
+        "date": "5 days ago"
+      },
+      {
+        "name": "Sunil B",
+        "rating": 4,
+        "comment": "Great for a family day out. The film sets are really cool. Good food at the food court too!",
+        "date": "2 weeks ago"
+      },
+      {
+        "name": "Riya S",
+        "rating": 3,
+        "comment": "Fun place but a bit far from Bangalore. Worth it if you plan to spend the full day there.",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#ec4899",
+    "emoji": "🎬",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "family",
+      "full-day"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bowling Co. - Phoenix Mall",
+    "slug": "bowling-co-phoenix",
+    "category": "Gaming Zone",
+    "location": {
+      "area": "Whitefield",
+      "address": "Phoenix Marketcity, Whitefield Main Road",
+      "city": "Bangalore",
+      "pincode": "560048",
+      "lat": 12.9981,
+      "lng": 77.6967
+    },
+    "pricing": {
+      "adult": 350,
+      "child": 280,
+      "couple": 650
+    },
+    "timings": {
+      "open": "11:00",
+      "close": "23:00",
+      "slots": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00",
+        "19:00",
+        "21:00"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 60,
+    "rating": 4.2,
+    "review_count": 2100,
+    "description": "Premium bowling alley with 12 lanes, arcade games and a full-service diner. Great for friends, families and corporate outings with cosmic bowling nights on weekends.",
+    "highlights": [
+      "12 premium lanes",
+      "Cosmic bowling on weekends",
+      "Arcade gaming zone",
+      "Full-service diner",
+      "Live scoring system"
+    ],
+    "amenities": [
+      "Shoe rental included",
+      "Snack bar",
+      "Lockers",
+      "Parking",
+      "WiFi"
+    ],
+    "what_to_carry": [
+      "Comfortable socks",
+      "Casual clothing"
+    ],
+    "age_limit": "5+ years",
+    "tags": [
+      "Bowling",
+      "Arcade",
+      "Family",
+      "Indoor",
+      "Corporate"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/4192/bowling-game-ball-strike.jpg?w=800&q=80",
+      "https://images.pexels.com/photos/40869/pexels-photo-40869.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3551307/pexels-photo-3551307.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Tarun J",
+        "rating": 4,
+        "comment": "Great lanes, well maintained. Cosmic bowling on Saturday night with the lights and music is super fun!",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Shreya M",
+        "rating": 4,
+        "comment": "Perfect for a casual hangout with friends. Food at the diner is decent too.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Naveen R",
+        "rating": 4,
+        "comment": "Booked for a birthday party, staff arranged everything nicely. Kids loved the arcade section.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#0ea5e9",
+    "emoji": "🎳",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "date-night",
+      "birthday",
+      "corporate"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "GoKart Adventures Electronic City",
+    "slug": "gokart-electronic-city",
+    "category": "Adventure Sports",
+    "location": {
+      "area": "Electronic City",
+      "address": "Hosur Road, Electronic City Phase 1",
+      "city": "Bangalore",
+      "pincode": "560100",
+      "lat": 12.8452,
+      "lng": 77.6602
+    },
+    "pricing": {
+      "adult": 550,
+      "child": 0,
+      "couple": 1000
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "20:00",
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00"
+      ],
+      "slot_duration_mins": 20,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 16,
+    "rating": 4.3,
+    "review_count": 1980,
+    "description": "Outdoor go-karting track designed for speed lovers, with petrol-powered karts reaching up to 60 km/h. A thrilling experience for adults and teens looking for an adrenaline rush.",
+    "highlights": [
+      "Petrol karts up to 60km/h",
+      "350m outdoor track",
+      "Multiple kart categories",
+      "Group race events",
+      "Live leaderboard"
+    ],
+    "amenities": [
+      "Helmets & gear provided",
+      "Café",
+      "Parking",
+      "Spectator area"
+    ],
+    "what_to_carry": [
+      "Closed shoes",
+      "Sunglasses (outdoor track)"
+    ],
+    "age_limit": "12+ years, min height 140cm",
+    "tags": [
+      "Go-Kart",
+      "Outdoor",
+      "Racing",
+      "Thrill",
+      "Teens"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/8985462/pexels-photo-8985462.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/12715073/pexels-photo-12715073.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/8985454/pexels-photo-8985454.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Kiran T",
+        "rating": 5,
+        "comment": "Outdoor karting is way more thrilling than indoor! The petrol karts are fast and well maintained.",
+        "date": "4 days ago"
+      },
+      {
+        "name": "Megha S",
+        "rating": 4,
+        "comment": "Great for a Sunday morning adrenaline rush with friends. Track has nice curves.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Arvind P",
+        "rating": 4,
+        "comment": "Staff briefs you well on safety. Loved the race format with live timing!",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#dc2626",
+    "emoji": "🏁",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "thrill",
+      "date-night"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Decathlon Sports Arena",
+    "slug": "decathlon-sports-arena",
+    "category": "Sports Zone",
+    "location": {
+      "area": "Sarjapur Road",
+      "address": "Decathlon Sports Complex, Sarjapur Road",
+      "city": "Bangalore",
+      "pincode": "560035",
+      "lat": 12.9001,
+      "lng": 77.685
+    },
+    "pricing": {
+      "adult": 250,
+      "child": 180,
+      "couple": 450
+    },
+    "timings": {
+      "open": "06:00",
+      "close": "22:00",
+      "slots": [
+        "06:00",
+        "08:00",
+        "10:00",
+        "16:00",
+        "18:00",
+        "20:00"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 100,
+    "rating": 4.4,
+    "review_count": 5200,
+    "description": "Massive sports complex offering badminton, table tennis, squash, basketball and futsal courts. Affordable rates with high-quality equipment available for rent.",
+    "highlights": [
+      "8 badminton courts",
+      "Squash courts",
+      "Basketball court",
+      "Table tennis",
+      "Equipment rental available"
+    ],
+    "amenities": [
+      "Equipment rental",
+      "Changing rooms",
+      "Cafeteria",
+      "Parking",
+      "Pro shop"
+    ],
+    "what_to_carry": [
+      "Sports shoes (non-marking)",
+      "Sports attire",
+      "Water bottle"
+    ],
+    "age_limit": "All ages",
+    "tags": [
+      "Badminton",
+      "Squash",
+      "Basketball",
+      "Sports",
+      "Affordable"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=800&q=80",
+      "https://images.unsplash.com/photo-1613918431703-aa50889a3a04?w=800&q=80",
+      "https://images.unsplash.com/photo-1593766827228-8737b4534aa6?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Pranav K",
+        "rating": 5,
+        "comment": "Best value sports facility in Bangalore! Courts are clean and well lit. Booking via app is super easy.",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Sandhya V",
+        "rating": 4,
+        "comment": "Play badminton here every weekend with friends. Great quality nets and flooring.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Rakesh M",
+        "rating": 5,
+        "comment": "Squash courts are top notch. Equipment rental saves the hassle of carrying your own gear.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#16a34a",
+    "emoji": "🏸",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "fitness",
+      "corporate"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Paintball Zone Bangalore",
+    "slug": "paintball-zone-bangalore",
+    "category": "Adventure Sports",
+    "location": {
+      "area": "Yelahanka",
+      "address": "Doddaballapur Road, Near Yelahanka New Town",
+      "city": "Bangalore",
+      "pincode": "560064",
+      "lat": 13.1007,
+      "lng": 77.5963
+    },
+    "pricing": {
+      "adult": 800,
+      "child": 0,
+      "couple": 1500
+    },
+    "timings": {
+      "open": "09:00",
+      "close": "18:00",
+      "slots": [
+        "09:00",
+        "11:00",
+        "13:00",
+        "15:00"
+      ],
+      "slot_duration_mins": 90,
+      "days_open": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 40,
+    "rating": 4.5,
+    "review_count": 1340,
+    "description": "Outdoor paintball arena with multiple battlefields including jungle, urban warfare and capture-the-flag zones. Perfect for corporate team building and bachelor parties.",
+    "highlights": [
+      "3 different battlefield themes",
+      "100 paintballs included",
+      "Team vs team format",
+      "Professional referees",
+      "Group discounts"
+    ],
+    "amenities": [
+      "Full protective gear",
+      "Changing rooms",
+      "Refreshments",
+      "Parking",
+      "First aid"
+    ],
+    "what_to_carry": [
+      "Old clothes (paint stains)",
+      "Closed shoes",
+      "Extra clothes to change"
+    ],
+    "age_limit": "14+ years",
+    "tags": [
+      "Paintball",
+      "Outdoor",
+      "Team Building",
+      "Corporate",
+      "Thrill"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/8848339/pexels-photo-8848339.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3621926/pexels-photo-3621926.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/8848301/pexels-photo-8848301.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Varun D",
+        "rating": 5,
+        "comment": "Did this for my office offsite. Insane fun! The jungle battlefield felt so real.",
+        "date": "5 days ago"
+      },
+      {
+        "name": "Ishita B",
+        "rating": 4,
+        "comment": "Got a few bruises but totally worth it. Great team bonding activity!",
+        "date": "2 weeks ago"
+      },
+      {
+        "name": "Mohit A",
+        "rating": 5,
+        "comment": "100 paintballs go by fast, but you can buy more. Refs keep things fair and safe.",
+        "date": "1 month ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#7c3aed",
+    "emoji": "🔫",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "thrill",
+      "corporate"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Laser Tag Arena - Indiranagar",
+    "slug": "laser-tag-indiranagar",
+    "category": "Gaming Zone",
+    "location": {
+      "area": "Indiranagar",
+      "address": "100 Feet Road, Indiranagar",
+      "city": "Bangalore",
+      "pincode": "560038",
+      "lat": 12.9716,
+      "lng": 77.6412
+    },
+    "pricing": {
+      "adult": 450,
+      "child": 350,
+      "couple": 850
+    },
+    "timings": {
+      "open": "12:00",
+      "close": "23:00",
+      "slots": [
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ],
+      "slot_duration_mins": 30,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 24,
+    "rating": 4.3,
+    "review_count": 2750,
+    "description": "Immersive laser tag arena with neon-lit multi-level battlefield, fog effects and surround sound. A futuristic combat experience perfect for groups and birthday parties.",
+    "highlights": [
+      "Multi-level neon arena",
+      "Fog & sound effects",
+      "Team-based missions",
+      "Live scoreboards",
+      "Birthday packages"
+    ],
+    "amenities": [
+      "Equipment provided",
+      "Lounge area",
+      "Snack bar",
+      "AC arena",
+      "Lockers"
+    ],
+    "what_to_carry": [
+      "Comfortable shoes",
+      "Dark clothing recommended"
+    ],
+    "age_limit": "7+ years",
+    "tags": [
+      "Laser Tag",
+      "Indoor",
+      "Birthday Party",
+      "Teens",
+      "Group"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1551135049-8a33b5883817?w=800&q=80",
+      "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&q=80",
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Aditi R",
+        "rating": 4,
+        "comment": "Super fun for a group of friends! The neon arena with fog looks amazing. Highly recommend at night.",
+        "date": "1 day ago"
+      },
+      {
+        "name": "Yash G",
+        "rating": 5,
+        "comment": "Booked for my brother's birthday, kids and adults both had a blast. Staff manages groups well.",
+        "date": "6 days ago"
+      },
+      {
+        "name": "Priyanka N",
+        "rating": 4,
+        "comment": "Great cardio workout disguised as fun! 30 minutes flies by. Multiple game modes available.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#a855f7",
+    "emoji": "🔦",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "birthday",
+      "date-night",
+      "thrill"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Horse Riding & Equestrian Club",
+    "slug": "horse-riding-club-bangalore",
+    "category": "Adventure Sports",
+    "location": {
+      "area": "Devanahalli",
+      "address": "Near Bangalore International Airport, Devanahalli",
+      "city": "Bangalore",
+      "pincode": "562110",
+      "lat": 13.241,
+      "lng": 77.694
+    },
+    "pricing": {
+      "adult": 1200,
+      "child": 800,
+      "couple": 2200
+    },
+    "timings": {
+      "open": "06:30",
+      "close": "10:00",
+      "slots": [
+        "06:30",
+        "08:00",
+        "16:30"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 15,
+    "rating": 4.6,
+    "review_count": 680,
+    "description": "Premium equestrian club offering guided horse riding lessons and trail rides through scenic countryside near the airport. Suitable for beginners and experienced riders alike.",
+    "highlights": [
+      "Trained horses & instructors",
+      "Scenic trail rides",
+      "Beginner lessons available",
+      "Photo opportunities",
+      "Stable tour included"
+    ],
+    "amenities": [
+      "Riding gear provided",
+      "Helmets",
+      "Refreshments",
+      "Parking",
+      "Washrooms"
+    ],
+    "what_to_carry": [
+      "Long pants",
+      "Closed shoes",
+      "Sunscreen"
+    ],
+    "age_limit": "6+ years",
+    "tags": [
+      "Horse Riding",
+      "Outdoor",
+      "Nature",
+      "Premium",
+      "Family"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=800&q=80",
+      "https://images.unsplash.com/photo-1568740142669-0deef6d0f8b1?w=800&q=80",
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Ritu A",
+        "rating": 5,
+        "comment": "Such a peaceful and unique experience! The instructors are patient with beginners. Loved the trail ride.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Sameer K",
+        "rating": 5,
+        "comment": "Took my daughter for her first horse riding lesson, the staff was wonderful with kids.",
+        "date": "2 weeks ago"
+      },
+      {
+        "name": "Anjali D",
+        "rating": 4,
+        "comment": "Beautiful location away from the city. Horses are well taken care of. Slightly pricey but worth it.",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#92400e",
+    "emoji": "🐎",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "date-night",
+      "family"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Escape Hunt Bangalore",
+    "slug": "escape-hunt-bangalore",
+    "category": "Gaming Zone",
+    "location": {
+      "area": "Indiranagar",
+      "address": "12th Main, HAL 2nd Stage, Indiranagar",
+      "city": "Bangalore",
+      "pincode": "560008",
+      "lat": 12.9719,
+      "lng": 77.6398
+    },
+    "pricing": {
+      "adult": 650,
+      "child": 550,
+      "couple": 1200
+    },
+    "timings": {
+      "open": "11:00",
+      "close": "21:00",
+      "slots": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00",
+        "19:00"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 24,
+    "rating": 4.7,
+    "review_count": 1890,
+    "description": "Immersive escape room experiences with mystery-themed rooms designed by international game designers. Solve puzzles, find clues and escape before time runs out!",
+    "highlights": [
+      "5 unique themed rooms",
+      "60-minute challenges",
+      "Live game master support",
+      "Group bookings (2-6 people)",
+      "Photo souvenir included"
+    ],
+    "amenities": [
+      "AC rooms",
+      "Waiting lounge",
+      "Lockers",
+      "Parking nearby"
+    ],
+    "what_to_carry": [
+      "Nothing - just your brain!",
+      "Comfortable clothing"
+    ],
+    "age_limit": "8+ years (under 12 with adult)",
+    "tags": [
+      "Escape Room",
+      "Puzzle",
+      "Indoor",
+      "Group",
+      "Mystery"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/3194524/pexels-photo-3194524.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3243090/pexels-photo-3243090.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/2079438/pexels-photo-2079438.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Nikhil V",
+        "rating": 5,
+        "comment": "Mind-blowing puzzle design! We barely escaped with 2 minutes left. Game master gave great hints.",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Tanya S",
+        "rating": 5,
+        "comment": "Did 2 different rooms with friends, both were creative and challenging. Highly recommend the detective theme!",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Harsha B",
+        "rating": 4,
+        "comment": "Great team activity, really tests your problem-solving skills. Book in advance, popular on weekends.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#0d9488",
+    "emoji": "🔐",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "date-night",
+      "corporate"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Cycling & Skating Track - Cubbon Park",
+    "slug": "cycling-skating-cubbon-park",
+    "category": "Sports Zone",
+    "location": {
+      "area": "Cubbon Park",
+      "address": "Kasturba Road, Cubbon Park",
+      "city": "Bangalore",
+      "pincode": "560001",
+      "lat": 12.9763,
+      "lng": 77.5929
+    },
+    "pricing": {
+      "adult": 150,
+      "child": 100,
+      "couple": 250
+    },
+    "timings": {
+      "open": "06:00",
+      "close": "09:00",
+      "slots": [
+        "06:00",
+        "07:00",
+        "08:00"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 50,
+    "rating": 4.1,
+    "review_count": 3100,
+    "description": "Scenic cycling and skating tracks within Bangalore's iconic green lung, Cubbon Park. Rent bicycles, skates and cycle through tree-lined paths in the heart of the city.",
+    "highlights": [
+      "Tree-lined cycling paths",
+      "Bicycle & skate rentals",
+      "Morning jogger community",
+      "Heritage building views",
+      "Pet-friendly park"
+    ],
+    "amenities": [
+      "Equipment rental",
+      "Drinking water",
+      "Restrooms",
+      "Seating areas"
+    ],
+    "what_to_carry": [
+      "Comfortable sportswear",
+      "Water bottle",
+      "Cap/sunscreen"
+    ],
+    "age_limit": "All ages",
+    "tags": [
+      "Cycling",
+      "Skating",
+      "Outdoor",
+      "Morning",
+      "Budget"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1571333250630-f0230c320b6d?w=800&q=80",
+      "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80",
+      "https://images.unsplash.com/photo-1486591038957-e9be0e7ff5e6?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Deepak S",
+        "rating": 4,
+        "comment": "Lovely way to start the day! Cycling through Cubbon Park's greenery is so refreshing.",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Fatima K",
+        "rating": 4,
+        "comment": "Affordable and great for kids to learn skating. Track is smooth and well shaded.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Joel M",
+        "rating": 4,
+        "comment": "Best budget activity in Bangalore. Rental bikes are decent quality. Go early to avoid crowds.",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#65a30d",
+    "emoji": "🚴",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "fitness",
+      "family"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "The Yarn Club - Pottery Studio",
+    "slug": "yarn-club-pottery-studio",
+    "category": "Creative Arts",
+    "location": {
+      "area": "Indiranagar",
+      "address": "12th Main, Indiranagar 1st Stage",
+      "city": "Bangalore",
+      "pincode": "560038",
+      "lat": 12.9731,
+      "lng": 77.6408
+    },
+    "pricing": {
+      "adult": 1200,
+      "child": 900,
+      "couple": 2200
+    },
+    "timings": {
+      "open": "10:00",
+      "close": "20:00",
+      "slots": [
+        "10:00",
+        "13:00",
+        "16:00",
+        "18:30"
+      ],
+      "slot_duration_mins": 120,
+      "days_open": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 12,
+    "rating": 4.8,
+    "review_count": 940,
+    "description": "Hands-on pottery and ceramics studio offering wheel-throwing workshops for all skill levels. Create your own bowl, mug or vase under expert guidance and take home your masterpiece after firing.",
+    "highlights": [
+      "Pottery wheel sessions",
+      "Expert-guided workshops",
+      "Take home your creation",
+      "Glazing included",
+      "Small group sizes"
+    ],
+    "amenities": [
+      "All materials provided",
+      "Apron given",
+      "Refreshments",
+      "AC studio",
+      "Parking nearby"
+    ],
+    "what_to_carry": [
+      "Old clothes (clay stains)",
+      "Hair tie for long hair"
+    ],
+    "age_limit": "8+ years",
+    "tags": [
+      "Pottery",
+      "Art",
+      "Creative",
+      "Relaxing",
+      "Date Night"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/3094799/pexels-photo-3094799.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/4992870/pexels-photo-4992870.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/2162938/pexels-photo-2162938.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Swathi R",
+        "rating": 5,
+        "comment": "Such a calming experience! The instructor was super patient and helped me make a beautiful bowl.",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Vivek N",
+        "rating": 5,
+        "comment": "Did this for a date and it was amazing - so much fun getting messy together! Highly recommend.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Lakshmi P",
+        "rating": 4,
+        "comment": "Great stress relief activity. The studio is cozy and the staff really know their craft.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#b45309",
+    "emoji": "🏺",
+    "collections": [
+      "date-night",
+      "indoor",
+      "rainy-day",
+      "creative"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Block & Tackle - Board Game Cafe",
+    "slug": "block-tackle-board-game-cafe",
+    "category": "Gaming Zone",
+    "location": {
+      "area": "Koramangala",
+      "address": "5th Block, Koramangala",
+      "city": "Bangalore",
+      "pincode": "560095",
+      "lat": 12.9352,
+      "lng": 77.619
+    },
+    "pricing": {
+      "adult": 300,
+      "child": 250,
+      "couple": 550
+    },
+    "timings": {
+      "open": "12:00",
+      "close": "23:00",
+      "slots": [
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00"
+      ],
+      "slot_duration_mins": 120,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 40,
+    "rating": 4.6,
+    "review_count": 1750,
+    "description": "Cozy board game cafe with a library of 200+ games from strategy classics to party games. Order food and drinks while game masters help you learn new games with friends.",
+    "highlights": [
+      "200+ board games",
+      "Game masters to teach rules",
+      "Cafe with snacks & drinks",
+      "Tournament nights",
+      "Comfortable seating"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Food & beverages",
+      "AC seating",
+      "Game guides available"
+    ],
+    "what_to_carry": [
+      "Nothing - just bring friends!"
+    ],
+    "age_limit": "6+ years",
+    "tags": [
+      "Board Games",
+      "Cafe",
+      "Indoor",
+      "Group",
+      "Chill"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/776654/pexels-photo-776654.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/4691567/pexels-photo-4691567.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1422386/pexels-photo-1422386.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Anish K",
+        "rating": 5,
+        "comment": "Spent 3 hours here and didn't realize the time pass! Great collection of games and friendly staff.",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Reema T",
+        "rating": 4,
+        "comment": "Perfect for rainy day hangouts. The game masters are super helpful for learning new games.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Faisal A",
+        "rating": 5,
+        "comment": "Food is decent and the vibe is so chill. We come here every month for game nights now.",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#7c2d12",
+    "emoji": "🎲",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "date-night",
+      "birthday",
+      "creative"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Sing It Loud - Karaoke Lounge",
+    "slug": "sing-it-loud-karaoke",
+    "category": "Gaming Zone",
+    "location": {
+      "area": "HSR Layout",
+      "address": "27th Main, HSR Layout Sector 2",
+      "city": "Bangalore",
+      "pincode": "560102",
+      "lat": 12.9116,
+      "lng": 77.6473
+    },
+    "pricing": {
+      "adult": 500,
+      "child": 400,
+      "couple": 900
+    },
+    "timings": {
+      "open": "14:00",
+      "close": "23:30",
+      "slots": [
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ],
+      "slot_duration_mins": 90,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 30,
+    "rating": 4.5,
+    "review_count": 1620,
+    "description": "Private karaoke rooms with massive song libraries across English, Hindi, Tamil, Telugu and Korean. Book a room for your group with mood lighting, sound systems and snack platters.",
+    "highlights": [
+      "Private rooms for groups",
+      "10,000+ songs library",
+      "Multi-language catalog",
+      "Mood lighting & disco effects",
+      "Snack platters available"
+    ],
+    "amenities": [
+      "Private AC rooms",
+      "Sound system",
+      "Food & beverages",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Your singing voice!",
+      "Comfortable clothes"
+    ],
+    "age_limit": "10+ years",
+    "tags": [
+      "Karaoke",
+      "Music",
+      "Birthday Party",
+      "Group",
+      "Indoor"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/4087492/pexels-photo-4087492.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1226398/pexels-photo-1226398.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1916824/pexels-photo-1916824.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Ananya V",
+        "rating": 5,
+        "comment": "Such a fun girls night out! The private room felt so exclusive and the song library is massive.",
+        "date": "4 days ago"
+      },
+      {
+        "name": "Rohan D",
+        "rating": 4,
+        "comment": "Booked for my friend's birthday, everyone had a blast singing their favorite songs. Sound quality is great.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Keerthi M",
+        "rating": 5,
+        "comment": "Loved the Tamil and Telugu song collection! Lighting effects make it feel like a real concert.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#c026d3",
+    "emoji": "🎤",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "birthday",
+      "date-night",
+      "creative"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "PuttBox - Mini Golf Arena",
+    "slug": "puttbox-mini-golf",
+    "category": "Sports Zone",
+    "location": {
+      "area": "JP Nagar",
+      "address": "24th Main Road, JP Nagar 7th Phase",
+      "city": "Bangalore",
+      "pincode": "560078",
+      "lat": 12.8988,
+      "lng": 77.5856
+    },
+    "pricing": {
+      "adult": 400,
+      "child": 300,
+      "couple": 750
+    },
+    "timings": {
+      "open": "11:00",
+      "close": "22:00",
+      "slots": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00",
+        "19:00",
+        "21:00"
+      ],
+      "slot_duration_mins": 45,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 32,
+    "rating": 4.3,
+    "review_count": 1430,
+    "description": "Glow-in-the-dark mini golf course with 18 themed holes featuring obstacles, ramps and UV-lit decor. A fun, quirky activity suitable for all ages with a vibrant arcade-bar atmosphere.",
+    "highlights": [
+      "18-hole glow-in-the-dark course",
+      "Themed obstacle holes",
+      "UV neon decor",
+      "Score tracking app",
+      "Snack bar"
+    ],
+    "amenities": [
+      "Putters & balls provided",
+      "Snack bar",
+      "AC arena",
+      "Lockers"
+    ],
+    "what_to_carry": [
+      "Comfortable shoes"
+    ],
+    "age_limit": "5+ years",
+    "tags": [
+      "Mini Golf",
+      "Glow in Dark",
+      "Family",
+      "Indoor",
+      "Fun"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/1325653/pexels-photo-1325653.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3621168/pexels-photo-3621168.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Tanvi S",
+        "rating": 4,
+        "comment": "The glow-in-the-dark theme is so cool! Great fun for both kids and adults. Some holes are tricky!",
+        "date": "5 days ago"
+      },
+      {
+        "name": "Gautam R",
+        "rating": 4,
+        "comment": "Quirky and fun date idea. The neon decor makes for great photos too.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Pooja K",
+        "rating": 5,
+        "comment": "Took my nephew here, he loved every hole! Staff is friendly and explains rules well.",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#22c55e",
+    "emoji": "⛳",
+    "collections": [
+      "indoor",
+      "rainy-day",
+      "family",
+      "date-night",
+      "birthday"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Archery Republic",
+    "slug": "archery-republic-bangalore",
+    "category": "Adventure Sports",
+    "location": {
+      "area": "Bannerghatta Road",
+      "address": "Near Meenakshi Mall, Bannerghatta Road",
+      "city": "Bangalore",
+      "pincode": "560076",
+      "lat": 12.8845,
+      "lng": 77.5972
+    },
+    "pricing": {
+      "adult": 450,
+      "child": 350,
+      "couple": 800
+    },
+    "timings": {
+      "open": "09:00",
+      "close": "19:00",
+      "slots": [
+        "09:00",
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00"
+      ],
+      "slot_duration_mins": 45,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 20,
+    "rating": 4.4,
+    "review_count": 1080,
+    "description": "Professional archery range offering beginner-friendly sessions with certified coaches. Learn proper stance, aim and release techniques while shooting at traditional targets.",
+    "highlights": [
+      "Certified archery coaches",
+      "Beginner-friendly sessions",
+      "Traditional & compound bows",
+      "Target practice rounds",
+      "Safety briefing included"
+    ],
+    "amenities": [
+      "All equipment provided",
+      "Safety gear",
+      "Waiting lounge",
+      "Parking"
+    ],
+    "what_to_carry": [
+      "Comfortable clothing (no loose sleeves)",
+      "Closed shoes"
+    ],
+    "age_limit": "8+ years",
+    "tags": [
+      "Archery",
+      "Outdoor",
+      "Skill",
+      "Beginner Friendly",
+      "Focus"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/8005397/pexels-photo-8005397.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/8005397/pexels-photo-8005397.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/6253918/pexels-photo-6253918.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Karthik B",
+        "rating": 5,
+        "comment": "Coaches are very patient with beginners. Felt like Robin Hood by the end of the session!",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Diya M",
+        "rating": 4,
+        "comment": "Great unique activity for a weekend. The instructors really focus on proper form and safety.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Sanjay L",
+        "rating": 4,
+        "comment": "Calming yet challenging. Good for improving focus and concentration. Will come back to improve my score!",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#15803d",
+    "emoji": "🏹",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "fitness",
+      "thrill"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Clay Story Art Studio",
+    "slug": "clay-story-art-studio",
+    "category": "Creative Arts",
+    "location": {
+      "area": "Jayanagar",
+      "address": "4th Block, Jayanagar",
+      "city": "Bangalore",
+      "pincode": "560011",
+      "lat": 12.925,
+      "lng": 77.5938
+    },
+    "pricing": {
+      "adult": 999,
+      "child": 750,
+      "couple": 1800
+    },
+    "timings": {
+      "open": "10:30",
+      "close": "19:30",
+      "slots": [
+        "10:30",
+        "13:00",
+        "15:30",
+        "18:00"
+      ],
+      "slot_duration_mins": 90,
+      "days_open": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 15,
+    "rating": 4.7,
+    "review_count": 720,
+    "description": "Creative art studio offering canvas painting, terracotta art and DIY craft workshops. Sip a coffee while painting your own canvas guided by professional artists - no experience needed.",
+    "highlights": [
+      "Canvas painting sessions",
+      "Terracotta & craft workshops",
+      "All skill levels welcome",
+      "Take home your artwork",
+      "Coffee & snacks included"
+    ],
+    "amenities": [
+      "All art materials provided",
+      "Apron given",
+      "Coffee/tea included",
+      "AC studio"
+    ],
+    "what_to_carry": [
+      "Old clothes (paint may splash)"
+    ],
+    "age_limit": "6+ years",
+    "tags": [
+      "Painting",
+      "Art",
+      "Creative",
+      "Relaxing",
+      "Date Night"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/1646953/pexels-photo-1646953.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1646919/pexels-photo-1646919.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3094218/pexels-photo-3094218.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Nandini S",
+        "rating": 5,
+        "comment": "So therapeutic! The artist guiding us was wonderful and my painting actually looks good!",
+        "date": "2 days ago"
+      },
+      {
+        "name": "Abhinav T",
+        "rating": 5,
+        "comment": "Did this with my partner for our anniversary - such a sweet and creative date idea.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Ramya K",
+        "rating": 4,
+        "comment": "Great way to unwind after a stressful week. The coffee was a lovely touch too!",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#db2777",
+    "emoji": "🎨",
+    "collections": [
+      "date-night",
+      "indoor",
+      "rainy-day",
+      "creative",
+      "family"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Skyye Rooftop Cricket Nets",
+    "slug": "skyye-rooftop-cricket",
+    "category": "Sports Zone",
+    "location": {
+      "area": "Malleshwaram",
+      "address": "8th Cross, Malleshwaram",
+      "city": "Bangalore",
+      "pincode": "560003",
+      "lat": 13.0027,
+      "lng": 77.5703
+    },
+    "pricing": {
+      "adult": 300,
+      "child": 200,
+      "couple": 0
+    },
+    "timings": {
+      "open": "06:00",
+      "close": "21:00",
+      "slots": [
+        "06:00",
+        "07:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00"
+      ],
+      "slot_duration_mins": 60,
+      "days_open": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 16,
+    "rating": 4.2,
+    "review_count": 1280,
+    "description": "Rooftop cricket practice nets with bowling machines set at various speeds. Perfect for honing your batting technique with friends or getting coaching from former state-level players.",
+    "highlights": [
+      "Bowling machines (multiple speeds)",
+      "4 practice nets",
+      "Optional coaching available",
+      "Rooftop city views",
+      "Equipment rental"
+    ],
+    "amenities": [
+      "Bat & pad rental",
+      "Drinking water",
+      "Changing room",
+      "Seating area"
+    ],
+    "what_to_carry": [
+      "Sports shoes",
+      "Cricket gear (or rent on-site)"
+    ],
+    "age_limit": "10+ years",
+    "tags": [
+      "Cricket",
+      "Practice Nets",
+      "Sports",
+      "Fitness",
+      "Coaching"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/3628912/pexels-photo-3628912.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3621104/pexels-photo-3621104.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/1661950/pexels-photo-1661950.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Vignesh R",
+        "rating": 4,
+        "comment": "Bowling machine speeds go up pretty high, good challenge for serious players. Nets are well maintained.",
+        "date": "3 days ago"
+      },
+      {
+        "name": "Manoj P",
+        "rating": 4,
+        "comment": "Great rooftop setting with nice breeze. Coaching session helped me fix my batting stance.",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Akhil V",
+        "rating": 5,
+        "comment": "Been coming here every Sunday morning for practice with my group. Highly recommend for cricket lovers!",
+        "date": "2 weeks ago"
+      }
+    ],
+    "is_featured": false,
+    "is_active": true,
+    "color": "#0369a1",
+    "emoji": "🏏",
+    "collections": [
+      "outdoor",
+      "sunny-day",
+      "fitness",
+      "indoor"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Nawab's Kitchen - Cooking Studio",
+    "slug": "nawabs-kitchen-cooking-studio",
+    "category": "Creative Arts",
+    "location": {
+      "area": "Frazer Town",
+      "address": "Coles Road, Frazer Town",
+      "city": "Bangalore",
+      "pincode": "560005",
+      "lat": 12.9952,
+      "lng": 77.6122
+    },
+    "pricing": {
+      "adult": 1500,
+      "child": 1000,
+      "couple": 2800
+    },
+    "timings": {
+      "open": "11:00",
+      "close": "20:00",
+      "slots": [
+        "11:00",
+        "15:00",
+        "18:00"
+      ],
+      "slot_duration_mins": 150,
+      "days_open": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    "capacity_per_slot": 12,
+    "rating": 4.8,
+    "review_count": 560,
+    "description": "Hands-on cooking workshops teaching authentic Hyderabadi biryani, kebabs and regional Indian specialties. Learn from home chefs and enjoy the dishes you cook as a complete meal at the end.",
+    "highlights": [
+      "Authentic regional recipes",
+      "Hands-on cooking experience",
+      "Eat what you cook",
+      "Small batch classes",
+      "Recipe booklet to take home"
+    ],
+    "amenities": [
+      "All ingredients provided",
+      "Aprons given",
+      "AC kitchen studio",
+      "Parking nearby"
+    ],
+    "what_to_carry": [
+      "Comfortable clothes",
+      "Appetite!"
+    ],
+    "age_limit": "12+ years",
+    "tags": [
+      "Cooking",
+      "Food",
+      "Creative",
+      "Date Night",
+      "Cultural"
+    ],
+    "images": [
+      "https://images.pexels.com/photos/4252136/pexels-photo-4252136.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/4253302/pexels-photo-4253302.jpeg?w=800&q=80",
+      "https://images.pexels.com/photos/3768148/pexels-photo-3768148.jpeg?w=800&q=80"
+    ],
+    "reviews": [
+      {
+        "name": "Zoya I",
+        "rating": 5,
+        "comment": "Learned to make biryani like my grandmother used to! The chef shared so many tips and tricks.",
+        "date": "4 days ago"
+      },
+      {
+        "name": "Rahul Verma",
+        "rating": 5,
+        "comment": "Best date activity ever - cooking together and then eating our creation. Such a fun bonding experience!",
+        "date": "1 week ago"
+      },
+      {
+        "name": "Sameera H",
+        "rating": 4,
+        "comment": "Authentic flavors and techniques. The recipe booklet is a nice touch to recreate at home.",
+        "date": "3 weeks ago"
+      }
+    ],
+    "is_featured": true,
+    "is_active": true,
+    "color": "#ea580c",
+    "emoji": "🍳",
+    "collections": [
+      "date-night",
+      "indoor",
+      "rainy-day",
+      "creative",
+      "family"
+    ]
+  }
+]
